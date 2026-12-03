@@ -20,6 +20,7 @@ I am a Senior Member of IEEE and currently serve as an Associate Editor for *IEE
 
 <h2 id="news" class="section-title news-section-title">News</h2>
 
+- **[Dec. 2026]** 入选广东省特支计划青年拔尖人才。
 - **[Nov. 2026]** 获中国商业联合会服务业科技创新奖一等奖（排名第二）。
 - **[Nov. 2026]** 获第二十三届中国电气自动化与电控系统学术年会优秀墙报论文奖。
 - **[Oct. 2026]** Named in the World's Top 2% Scientists list published by Elsevier and Stanford University for three consecutive years (2024–2026).
